@@ -10,6 +10,7 @@ maintain instead of twelve.
 | File | What it is |
 | --- | --- |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | how to report and how to send a pull request |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | contributor covenant v2.1 |
 | [`SECURITY.md`](SECURITY.md) | how to report a vulnerability privately, and what is already enforced |
 | [`ISSUE_TEMPLATE/bug_report.md`](ISSUE_TEMPLATE/bug_report.md) | bug report form |
 | [`ISSUE_TEMPLATE/feature_request.md`](ISSUE_TEMPLATE/feature_request.md) | feature request form |
