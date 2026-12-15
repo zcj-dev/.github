@@ -1,0 +1,8 @@
+# Issue template chooser
+
+## What do you want to report?
+
+- [Bug report](https://github.com/zcj-dev/.github/issues/new?template=bug_report.md) — something does not work as documented
+- [Feature request](https://github.com/zcj-dev/.github/issues/new?template=feature_request.md) — a capability or improvement
+
+For **security** problems, do **not** open a public issue — see [SECURITY.md](SECURITY.md).
