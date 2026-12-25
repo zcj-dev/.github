@@ -1,0 +1,21 @@
+{
+  "baseDirectory": ".",
+  "folderFilesToCheck": ["**/*.md"],
+  "extensions": [".md"],
+  "qualifiedPathByDefault": true,
+  "retryOn429": true,
+  "httpHeaders": [
+    {
+      "header": "User-Agent",
+      "value": "Mozilla/5.0 (compatible; zcj-dev-bot/1.0)"
+    }
+  ],
+  "ignorePatterns": [
+    "^mailto:",
+    "^tel:",
+    "^https://github.com/zcj-dev/"
+  ],
+  "aliveStatusCodes": [200, 201, 202, 204, 301, 302, 304, 403, 429],
+  "useQuietMode": false,
+  "useVerboseMode": true
+}
